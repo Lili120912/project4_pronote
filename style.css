@@ -1,0 +1,269 @@
+body {
+  font-family: "Montserrat", sans-serif;
+}
+.form {
+  width: 50%;
+  height: 50%;
+  border: 5px solid rgb(255, 0, 179);
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.header__name {
+  width: 343px;
+  height: 24px;
+  font-size: 20px;
+  font-weight: 600;
+  margin-left: 100px;
+  color: #4b4b4b;
+  font-family: "Montserrat", Arial, Verdana, Geneva, Helvetica, sans-serif;
+}
+.header {
+  height: 47px;
+  width: 100%;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-left: 8px;
+  padding-right: 8px;
+}
+.header__frison {
+  height: 45px;
+  width: 45px;
+  display: flex;
+  justify-content: left;
+}
+.header__right {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.header__logo {
+  width: 146px;
+  height: 40px;
+  margin-right: 8px;
+}
+.header__flag {
+  width: 16px;
+  height: 11px;
+  display: block;
+}
+.main {
+  height: 81%;
+  width: 100%;
+  background-color: #bf7cff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 260px;
+}
+body {
+  margin: 0;
+  padding: 0;
+}
+.login__img {
+  width: 70px;
+  height: 70px;
+  margin-bottom: 15px;
+}
+.letter {
+  background: url("sreenshot.png");
+  background-size: cover;
+}
+.btn__login {
+  display: flex;
+
+  margin-top: 5px;
+}
+.btn__submit:hover {
+  color: #004b41;
+}
+form:has(#login:not(:placeholder-shown)):has(#paroli:not(:placeholder-shown))
+  .btn__submit {
+  background-color: #008673;
+  color: white;
+  cursor: pointer;
+  transition: 1s;
+}
+s .r {
+  margin-bottom: 2px;
+}
+.btn__submit:hover {
+  background: #004b41;
+}
+
+#login {
+  width: 194px;
+  height: 24px;
+  letter-spacing: 0.7px;
+  border: 1px solid #00806e;
+  border-radius: 4px;
+  font-size: 11px;
+  outline: none;
+  padding-left: 4px;
+  padding-right: 4px;
+  padding-bottom: 4px;
+  padding-top: 4px;
+  margin-bottom: 16px;
+  margin-top: 2px;
+  font-style: italic;
+}
+#paroli {
+  width: 194px;
+  height: 24px;
+  padding-left: 4px;
+  padding-right: 4px;
+  padding-bottom: 4px;
+  padding-top: 4px;
+  border: 1px solid #00806e;
+  border-radius: 4px;
+  font-size: 11px;
+  outline: none;
+  margin-top: 2px;
+  font-style: italic;
+}
+.hint {
+  font-size: 11px;
+  text-align: right;
+  width: 100%;
+  margin-top: 0;
+  margin-bottom: 0;
+}
+.btn__connection {
+  display: flex;
+
+  justify-content: center;
+  align-items: center;
+  gap: 4px;
+}
+
+.icone-svg {
+  width: 15px;
+  height: 15px;
+}
+.right__text {
+  font-size: 11px;
+  color: #555;
+}
+.help {
+  display: flex;
+}
+.logo__roche {
+  height: 100px;
+  width: 99px;
+  margin-right: 20px;
+}
+input[type="radio"] {
+  accent-color: #00806e;
+  width: 16px;
+  height: 16px;
+
+  margin-left: 5px;
+
+  cursor: pointer;
+}
+.btn__submit {
+  padding: 12px;
+  margin-top: 10px;
+  background: #e0e0e0;
+  color: #888;
+  border: none;
+  border-radius: 25px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: default;
+  width: 300px;
+  height: 32px;
+  line-height: 10px;
+}
+.letter {
+  width: 500px;
+  height: 280px;
+  background-color: white;
+  margin-left: 25px;
+  margin-bottom: 35px;
+  border-radius: 8px;
+}
+.letter:hover {
+  cursor: pointer;
+}
+.right__text {
+  height: 11px;
+}
+.login_form {
+  height: 335px;
+  width: 330px;
+  background-color: #fffef7;
+  margin-right: 13px;
+
+  display: flex;
+  margin-top: 5px;
+  flex-direction: column;
+  align-items: center;
+  font-size: 12px;
+  margin-bottom: 20px;
+  padding: 20px;
+  padding-top: 0px;
+  border-radius: 8px;
+  box-shadow: 0 4px 25px rgba(0, 0, 0, 0.4);
+}
+.espace__pro {
+  margin-top: 15px;
+}
+.footer {
+  width: 100%;
+  height: 75px;
+  background-color: #4b4b4b;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 0 20px;
+  box-sizing: border-box;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+
+.footer__links {
+  display: flex;
+  align-items: center;
+}
+
+.footer__text {
+  font-size: 13px;
+  padding: 0 10px;
+  border-right: 1px solid #8793aa;
+  white-space: nowrap;
+}
+
+.footer__security {
+  border: 1px solid #aab4c8;
+  padding: 5px;
+  font-size: 9px;
+  text-align: center;
+}
+
+.footer__hosting {
+  font-size: 12px;
+  text-align: center;
+}
+
+.footer__logo {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.footer__logo strong {
+  font-size: 20px;
+  letter-spacing: 1px;
+}
+
+.footer__logo small {
+  font-size: 8px;
+}
+html {
+  scrollbar-width: none;
+}
